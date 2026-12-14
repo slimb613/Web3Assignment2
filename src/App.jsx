@@ -28,7 +28,7 @@ function App() {
   }, []);
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/Web3Assignment2">
       <Header />
       <div>{loading && <img src="/loading.gif" alt="Loading" />}</div>
       <body>
